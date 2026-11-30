@@ -1,12 +1,12 @@
-# Photoshop Crack / Repack MCP Integration Workflow
+# Photoshop Repack MCP Integration Workflow
 
-> **Connect AI Agents (Claude, Cursor, Antigravity) to local repacked/cracked Adobe Photoshop installations on Windows via the Model Context Protocol (MCP).**
+> **Connect AI Agents (Claude, Cursor, Antigravity) to local repacked & standalone Adobe Photoshop installations on Windows via the Model Context Protocol (MCP).**
 
 ---
 
 ## 📖 Overview
 
-This repository provides the configuration, diagnostics scripts, and setup guide to automate a local installation of **Adobe Photoshop** (including offline/cracked/repacked builds such as v24 / CC 2023 / CC 2024) using the **Model Context Protocol (MCP)**.
+This repository provides the configuration, diagnostics scripts, and setup guide to automate a local installation of **Adobe Photoshop** (including offline, repacked, and standalone builds such as v24 / CC 2023 / CC 2024) using the **Model Context Protocol (MCP)**.
 
 Photoshop MCP servers communicate with Photoshop **entirely offline** on Windows using:
 1. **Windows COM Automation (`Photoshop.Application`)**: Local inter-process communication interface.
@@ -18,7 +18,7 @@ Because local COM automation does **not** authenticate with Adobe Creative Cloud
 
 ## ⚡ What Works vs. What Doesn't
 
-| Feature | Supported on Repack/Crack? | Notes |
+| Feature | Supported on Repack? | Notes |
 | :--- | :---: | :--- |
 | **Document Creation & Sizing** | ✅ Yes | Canvas size, resolution/DPI, color modes (RGB/CMYK/Lab) |
 | **Layer & Asset Operations** | ✅ Yes | Shapes, masks, layer ordering, opacity, blend modes |
@@ -32,8 +32,8 @@ Because local COM automation does **not** authenticate with Adobe Creative Cloud
 
 ## ⚠️ The "Headless Execution" Trap (Crucial Gotcha)
 
-In cracked or repacked Photoshop editions:
-* When an external script attempts to start Photoshop headlessly in the background via `/Automation -Embedding`, the crack/license patch intercepts the launch and displays a splash screen or home screen.
+In standalone or repacked Photoshop editions:
+* When an external script attempts to start Photoshop headlessly in the background via `/Automation -Embedding`, the local launcher or patch intercepts the launch and displays a splash screen or home screen.
 * Because no interactive desktop window is active, **the process halts indefinitely waiting for GUI interaction**.
 
 ### The Golden Rule
