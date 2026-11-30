@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        "npx",
+        "-y",
+        "@alisaitteke/photoshop-mcp"
+      ],
+      "disabled": false
+    }
+  }
+}
