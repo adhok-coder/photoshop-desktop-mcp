@@ -4,6 +4,12 @@
 
 ---
 
+## 📌 About
+
+This project enables AI coding assistants and autonomous agents (such as Claude Desktop, Cursor, Antigravity, and Gemini) to directly interact with and control local installations of Adobe Photoshop on Windows. By leveraging Windows COM automation (`Photoshop.Application`) and Photoshop's built-in ExtendScript engine, the MCP server provides real-time, offline programmatic access to canvas creation, layer manipulation, typographical styling, filter adjustments, and multi-format rendering without requiring active Adobe Creative Cloud subscription checks.
+
+---
+
 ## 📖 Overview
 
 This repository provides the configuration, diagnostics scripts, and setup guide to automate a local installation of **Adobe Photoshop** (including offline, repacked, and standalone builds such as v24 / CC 2023 / CC 2024) using the **Model Context Protocol (MCP)**.
